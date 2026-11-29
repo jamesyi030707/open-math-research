@@ -1,0 +1,78 @@
+{
+  "vertices": [
+    12,
+    25,
+    41,
+    92,
+    104,
+    120,
+    217,
+    284,
+    360,
+    428,
+    524,
+    552,
+    568,
+    633,
+    648,
+    649,
+    793,
+    844
+  ],
+  "edges": 42,
+  "distinct_sums": 23,
+  "sum_rank": 8,
+  "edge_count_per_sum_histogram": {
+    "1": 10,
+    "2": 10,
+    "3": 2,
+    "6": 1
+  },
+  "repeat_equalities_per_unknown_block": 19,
+  "sum_known_block_distance_histogram": {
+    "6": 6,
+    "8": 17
+  },
+  "six_edge_example": {
+    "sum": 592,
+    "pairs": [
+      [
+        41,
+        633
+      ],
+      [
+        92,
+        524
+      ],
+      [
+        104,
+        568
+      ],
+      [
+        120,
+        552
+      ],
+      [
+        217,
+        649
+      ],
+      [
+        284,
+        844
+      ]
+    ],
+    "known_block_distance": 8
+  },
+  "edgewise_labels_counterexample": {
+    "flipped_edge": [
+      41,
+      633
+    ],
+    "comparison_edge": [
+      92,
+      524
+    ]
+  },
+  "quadratic_evaluation_rank": 23,
+  "new_exclusion_of_a_lift": false
+}
